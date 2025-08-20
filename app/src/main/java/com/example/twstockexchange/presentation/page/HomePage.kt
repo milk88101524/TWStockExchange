@@ -1,6 +1,5 @@
-package com.example.twstockexchange
+package com.example.twstockexchange.presentation.page
 
-import android.annotation.SuppressLint
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
@@ -21,7 +20,6 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.SheetState
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.rememberModalBottomSheetState
@@ -36,8 +34,11 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.example.twstockexchange.model.StockUIModel
-import com.example.twstockexchange.ui.theme.AppTheme
+import com.example.twstockexchange.presentation.view_model.StockViewModel
+import com.example.twstockexchange.presentation.view_model.StockViewModelFactory
+import com.example.twstockexchange.domain.entity.StockUIModel
+import com.example.twstockexchange.presentation.component.StockCard
+import com.example.twstockexchange.presentation.ui.theme.AppTheme
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

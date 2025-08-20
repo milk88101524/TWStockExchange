@@ -1,4 +1,4 @@
-package com.example.twstockexchange.ui.theme
+package com.example.twstockexchange.presentation.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.font.FontFamily

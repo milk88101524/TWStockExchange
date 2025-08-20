@@ -1,4 +1,4 @@
-package com.example.twstockexchange.ui.theme
+package com.example.twstockexchange.presentation.ui.theme
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme

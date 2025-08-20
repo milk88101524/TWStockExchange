@@ -1,29 +1,22 @@
-package com.example.twstockexchange
+package com.example.twstockexchange.data.repository
 
 import android.content.Context
-import android.util.Log
-import com.example.twstockexchange.model.BwibbuAll
-import com.example.twstockexchange.model.StockDayAll
-import com.example.twstockexchange.model.StockDayAvgAll
+import com.example.twstockexchange.domain.entity.BwibbuAll
+import com.example.twstockexchange.domain.entity.StockDayAll
+import com.example.twstockexchange.domain.entity.StockDayAvgAll
+import com.example.twstockexchange.domain.repository.StockRepository
 import kotlinx.serialization.json.Json
 
-class StockRepository(private val context: Context) {
+// data/repository/StockRepositoryImpl.kt
+class StockRepositoryImpl(private val context: Context) : StockRepository {
     private val bwibbuAlls = mutableListOf<BwibbuAll>()
     private val stockDayAlls = mutableListOf<StockDayAll>()
     private val stockDayAvgAlls = mutableListOf<StockDayAvgAll>()
 
     init {
-        if (bwibbuAlls.isEmpty()) {
-            loadBwibbuAlls()
-        }
-
-        if (stockDayAlls.isEmpty()) {
-            loadStockDayAlls()
-        }
-
-        if (stockDayAvgAlls.isEmpty()) {
-            loadStockDayAvgAlls()
-        }
+        if (bwibbuAlls.isEmpty()) loadBwibbuAlls()
+        if (stockDayAlls.isEmpty()) loadStockDayAlls()
+        if (stockDayAvgAlls.isEmpty()) loadStockDayAvgAlls()
     }
 
     private fun loadBwibbuAlls() {
@@ -50,9 +43,7 @@ class StockRepository(private val context: Context) {
         stockDayAvgAlls.addAll(loadedStockDayAvgAlls)
     }
 
-    fun getBwibbuAll(): List<BwibbuAll> = bwibbuAlls
-
-    fun getStockDayAll(): List<StockDayAll> = stockDayAlls
-
-    fun getStockDayAvgAll(): List<StockDayAvgAll> = stockDayAvgAlls
+    override fun getBwibbuAll(): List<BwibbuAll> = bwibbuAlls
+    override fun getStockDayAll(): List<StockDayAll> = stockDayAlls
+    override fun getStockDayAvgAll(): List<StockDayAvgAll> = stockDayAvgAlls
 }

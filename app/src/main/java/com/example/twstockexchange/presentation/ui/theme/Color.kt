@@ -1,4 +1,4 @@
-package com.example.twstockexchange.ui.theme
+package com.example.twstockexchange.presentation.ui.theme
 import androidx.compose.ui.graphics.Color
 
 val primaryLight = Color(0xFF8F4C38)

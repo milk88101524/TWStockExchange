@@ -1,4 +1,4 @@
-package com.example.twstockexchange
+package com.example.twstockexchange.presentation.view_model
 
 import android.content.Context
 import androidx.lifecycle.ViewModel

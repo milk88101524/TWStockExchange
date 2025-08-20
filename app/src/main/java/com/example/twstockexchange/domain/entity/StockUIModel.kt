@@ -1,4 +1,4 @@
-package com.example.twstockexchange.model
+package com.example.twstockexchange.domain.entity
 
 data class StockUIModel(
     val code: String,

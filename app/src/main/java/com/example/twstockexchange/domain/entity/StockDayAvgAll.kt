@@ -1,4 +1,4 @@
-package com.example.twstockexchange.model
+package com.example.twstockexchange.domain.entity
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
